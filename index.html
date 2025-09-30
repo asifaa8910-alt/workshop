@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Workshop 2025 - AMMA SOBHA Webworks LLP</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+     
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h3>WebDev Workshop 2025</h3>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <!-- <button class="theme-toggle" onclick="toggleTheme()">
+                <i class="fas fa-moon" id="theme-icon"></i>
+                <span id="theme-text">Dark</span>
+            </button> -->
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Web Development Workshop 2025</h1>
+                <p class="hero-subtitle">Organized by <span class="highlight">AMMA SOBHA Webworks LLP</span> at 
+Lovely Professional University</p>
+                <div class="hero-details">
+                    <div class="detail-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>March 15-17, 2025</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-clock"></i>
+                        <span>9:00 AM - 5:00 PM</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Computer Science Department</span>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="register.html" class="cta-button primary">Register Now</a>
+                    <button class="cta-button secondary" onclick="scrollToDetails()">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <div class="code-animation">
+                    <div class="code-line"></div>
+                    <div class="code-line"></div>
+                    <div class="code-line"></div>
+                    <div class="code-line"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About the Workshop</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        Join us for an intensive 3-day Web Development Workshop designed to take you from beginner to confident web developer. 
+                        This hands-on workshop covers the essential technologies and frameworks used in modern web development.
+                    </p>
+                    <div class="skills-grid">
+                        <h3>What You'll Learn:</h3>
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5 & Semantic Markup</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3 & Responsive Design</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-js-square"></i>
+                            <span>JavaScript & ES6+</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-react"></i>
+                            <span>React.js Fundamentals</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>Backend Development</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Mobile-First Design</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-target">
+                    <h3>Who Can Attend:</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Computer Science Students</li>
+                        <li><i class="fas fa-check"></i> Coding Enthusiasts</li>
+                        <li><i class="fas fa-check"></i> Complete Beginners</li>
+                        <li><i class="fas fa-check"></i> Career Switchers</li>
+                        <li><i class="fas fa-check"></i> Anyone interested in web development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Details Section -->
+    <section id="details" class="details">
+        <div class="container">
+            <h2 class="section-title">Workshop Details</h2>
+            <div class="details-grid">
+                <div class="schedule-card">
+                    <h3><i class="fas fa-calendar-check"></i> Schedule</h3>
+                    <div class="schedule-item">
+                        <div class="day">Day 1</div>
+                        <div class="topics">HTML5, CSS3, Responsive Design</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="day">Day 2</div>
+                        <div class="topics">JavaScript, DOM Manipulation, APIs</div>
+                    </div>
+                    <div class="schedule-item">
+                        <div class="day">Day 3</div>
+                        <div class="topics">React.js, Project Building, Deployment</div>
+                    </div>
+                </div>
+
+                <div class="trainer-card">
+                    <h3><i class="fas fa-user-tie"></i> Lead Trainer</h3>
+                    <div class="trainer-info">
+                        <div class="trainer-photo">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="trainer-details">
+                            <h4>Sarah Johnson</h4>
+                            <p class="trainer-title">Senior Full-Stack Developer</p>
+                            <p class="trainer-bio">
+                                With 8+ years of experience in web development, Sarah has worked with major tech companies 
+                                and has trained over 500+ students in modern web technologies.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="benefits-card">
+                    <h3><i class="fas fa-trophy"></i> Workshop Benefits</h3>
+                    <ul class="benefits-list">
+                        <li><i class="fas fa-certificate"></i> Industry-recognized certificate</li>
+                        <li><i class="fas fa-laptop-code"></i> Hands-on project experience</li>
+                        <li><i class="fas fa-users"></i> Networking opportunities</li>
+                        <li><i class="fas fa-book"></i> Comprehensive learning materials</li>
+                        <li><i class="fas fa-headset"></i> Post-workshop support</li>
+                        <li><i class="fas fa-briefcase"></i> Career guidance session</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Trainer Section
+    <section id="trainer" class="trainer-section">
+        <div class="container">
+            <h2 class="section-title">Meet Our Lead Trainer</h2>
+            <div class="trainer-showcase">
+                <div class="trainer-main">
+                    <div class="trainer-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="trainer-badge">
+                            <i class="fas fa-crown"></i>
+                            <span>Expert Trainer</span>
+                        </div>
+                    </div>
+                    <div class="trainer-details">
+                        <h3>Sarah Johnson</h3>
+                        <p class="trainer-title">Senior Full-Stack Developer & Tech Lead</p>
+                        <div class="trainer-stats">
+                            <div class="stat">
+                                <span class="number">8+</span>
+                                <span class="label">Years Experience</span>
+                            </div>
+                            <div class="stat">
+                                <span class="number">500+</span>
+                                <span class="label">Students Trained</span>
+                            </div>
+                            <div class="stat">
+                                <span class="number">50+</span>
+                                <span class="label">Projects Delivered</span>
+                            </div>
+                        </div>
+                        <p class="trainer-bio">
+                            With over 8 years of experience in web development, Sarah has worked with major tech companies 
+                            including Google, Microsoft, and Amazon. She specializes in modern JavaScript frameworks, 
+                            cloud technologies, and has trained over 500+ students in cutting-edge web technologies.
+                        </p>
+                        <div class="trainer-skills">
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">AWS</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">TypeScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="schedule-section">
+        <div class="container">
+            <h2 class="section-title">Workshop Schedule</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-play"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Day 1: Foundation & Frontend</h3>
+                        <div class="timeline-time">9:00 AM - 5:00 PM</div>
+                        <div class="timeline-topics">
+                            <div class="topic">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML5 & Semantic Markup</span>
+                            </div>
+                            <div class="topic">
+                                <i class="fab fa-css3-alt"></i>
+                                <span>CSS3 & Responsive Design</span>
+                            </div>
+                            <div class="topic">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Mobile-First Development</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Day 2: JavaScript & APIs</h3>
+                        <div class="timeline-time">9:00 AM - 5:00 PM</div>
+                        <div class="timeline-topics">
+                            <div class="topic">
+                                <i class="fab fa-js-square"></i>
+                                <span>JavaScript ES6+ & DOM</span>
+                            </div>
+                            <div class="topic">
+                                <i class="fas fa-plug"></i>
+                                <span>API Integration & Fetch</span>
+                            </div>
+                            <div class="topic">
+                                <i class="fas fa-tools"></i>
+                                <span>Development Tools & Debugging</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Day 3: React & Deployment</h3>
+                        <div class="timeline-time">9:00 AM - 5:00 PM</div>
+                        <div class="timeline-topics">
+                            <div class="topic">
+                                <i class="fab fa-react"></i>
+                                <span>React.js Fundamentals</span>
+                            </div>
+                            <div class="topic">
+                                <i class="fas fa-project-diagram"></i>
+                                <span>Project Building</span>
+                            </div>
+                            <div class="topic">
+                                <i class="fas fa-rocket"></i>
+                                <span>Deployment & Hosting</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Students Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "This workshop completely changed my perspective on web development. The hands-on approach 
+                            and practical projects made learning so much easier. Highly recommended!"
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-photo">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Alex Chen</h4>
+                            <p>Computer Science Student</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Sarah is an amazing instructor! She explained complex concepts in simple terms and 
+                            provided excellent support throughout the workshop. I built my first website in just 3 days!"
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-photo">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Maria Rodriguez</h4>
+                            <p>Web Development Enthusiast</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "The workshop structure was perfect for beginners like me. The step-by-step approach 
+                            and real-world projects gave me the confidence to pursue web development as a career."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-photo">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>David Kim</h4>
+                            <p>Career Switcher</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Outstanding workshop! The networking opportunities and post-workshop support helped me 
+                            land my first web development job. The certificate is also recognized by many employers."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-photo">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Emily Watson</h4>
+                            <p>Junior Developer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "The best investment I've made in my career! The practical approach and real-world projects 
+                            gave me the skills I needed to start freelancing immediately after the workshop."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-photo">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>James Wilson</h4>
+                            <p>Freelance Developer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Amazing experience! Sarah's teaching style is incredible. She made complex topics easy to 
+                            understand and the hands-on projects were exactly what I needed to build confidence."
+                        </p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-photo">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Lisa Thompson</h4>
+                            <p>UI/UX Designer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Web Development Journey?</h2>
+                <p>Join 500+ students who have already transformed their careers with our workshop</p>
+                <div class="cta-buttons">
+                    <a href="register.html" class="cta-button primary large">
+                        <i class="fas fa-user-plus"></i>
+                        Register Now
+                    </a>
+                    <button class="cta-button secondary large" onclick="scrollToDetails()">
+                        <i class="fas fa-info-circle"></i>
+                        View Details
+                    </button>
+                </div>
+                <div class="cta-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Students Trained</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Days Intensive</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>WebDev Workshop 2025</h3>
+                        <p>Powered by AMMA SOBHA Webworks LLP</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Workshop</a></li>
+                        <li><a href="#details">Schedule</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>workshop@ammasobha.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 (555) 123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Computer Science Department</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AMMA SOBHA Webworks LLP. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

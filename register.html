@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Web Development Workshop 2025</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h3>WebDev Workshop 2025</h3>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#schedule">Schedule</a></li>
+                <li><a href="index.html#testimonials">Reviews</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+            <!-- <button class="theme-toggle" onclick="toggleTheme()">
+                <i class="fas fa-moon" id="theme-icon"></i>
+                <span id="theme-text">Dark</span>
+            </button> -->
+        </div>
+    </nav>
+
+    <!-- Registration Section -->
+    <section class="registration-section">
+        <div class="container">
+            <div class="registration-container">
+                <div class="registration-header">
+                    <h1 class="registration-title">Register for Web Development Workshop 2025</h1>
+                    <p class="registration-subtitle">Join 500+ students in this intensive 3-day workshop</p>
+                    <div class="registration-badges">
+                        <div class="badge">
+                            <i class="fas fa-certificate"></i>
+                            <span>Industry Certificate</span>
+                        </div>
+                        <div class="badge">
+                            <i class="fas fa-users"></i>
+                            <span>Limited Seats</span>
+                        </div>
+                        <div class="badge">
+                            <i class="fas fa-clock"></i>
+                            <span>3 Days Intensive</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="registration-content">
+                    <div class="registration-form-container">
+                        <form class="registration-form" id="registrationForm">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required>
+                                <i class="fas fa-user form-icon"></i>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                    <i class="fas fa-envelope form-icon"></i>
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" required>
+                                    <i class="fas fa-phone form-icon"></i>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="college">College/University *</label>
+                                    <input type="text" id="college" name="college" required>
+                                    <i class="fas fa-graduation-cap form-icon"></i>
+                                </div>
+                                <div class="form-group">
+                                    <label for="course">Course/Program</label>
+                                    <input type="text" id="course" name="course">
+                                    <i class="fas fa-book form-icon"></i>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="experience">Programming Experience *</label>
+                                <select id="experience" name="experience" required>
+                                    <option value="">Select your experience level</option>
+                                    <option value="beginner">Complete Beginner</option>
+                                    <option value="basic">Basic (HTML/CSS only)</option>
+                                    <option value="intermediate">Intermediate (Some JavaScript)</option>
+                                    <option value="advanced">Advanced (Multiple languages)</option>
+                                </select>
+                                <i class="fas fa-code form-icon"></i>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="motivation">Why do you want to join this workshop? *</label>
+                                <textarea id="motivation" name="motivation" rows="4" required placeholder="Tell us about your goals and what you hope to achieve..."></textarea>
+                                <i class="fas fa-comment form-icon"></i>
+                            </div>
+
+                            <!-- <div class="form-group">
+                                <label for="dietary">Dietary Requirements (for lunch)</label>
+                                <input type="text" id="dietary" name="dietary" placeholder="Any specific dietary needs?">
+                                <i class="fas fa-utensils form-icon"></i>
+                            </div> -->
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="terms" name="terms" required>
+                                    <span class="checkmark"></span>
+                                    I agree to the <a href="#" class="terms-link">Terms and Conditions</a> and <a href="#" class="terms-link">Privacy Policy</a> *
+                                </label>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <span class="checkmark"></span>
+                                    Subscribe to our newsletter for updates and future workshops
+                                </label>
+                            </div>
+
+                            <button type="submit" class="submit-button">
+                                <i class="fas fa-paper-plane"></i>
+                                Register Now
+                                <div class="button-loading">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                </div>
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="registration-info">
+                        <div class="info-card">
+                            <h3><i class="fas fa-calendar-alt"></i> Workshop Details</h3>
+                            <div class="info-item">
+                                <strong>Date:</strong> March 15-17, 2025
+                            </div>
+                            <div class="info-item">
+                                <strong>Time:</strong> 9:00 AM - 5:00 PM
+                            </div>
+                            <div class="info-item">
+                                <strong>Venue:</strong> Computer Science Department
+                            </div>
+                            <div class="info-item">
+                                <strong>Duration:</strong> 3 Days Intensive
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <h3><i class="fas fa-gift"></i> What's Included</h3>
+                            <ul class="included-list">
+                                <li><i class="fas fa-check"></i> Industry-recognized certificate</li>
+                                <li><i class="fas fa-check"></i> Hands-on project experience</li>
+                                <li><i class="fas fa-check"></i> Learning materials & resources</li>
+                                <li><i class="fas fa-check"></i> Lunch & refreshments</li>
+                                <li><i class="fas fa-check"></i> Networking opportunities</li>
+                                <li><i class="fas fa-check"></i> Post-workshop support</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card">
+                            <h3><i class="fas fa-phone"></i> Need Help?</h3>
+                            <div class="contact-info">
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>workshop@ammasobha.com</span>
+                                </div>
+                                <div class="contact-item">
+                                    <i class="fas fa-phone"></i>
+                                    <span>+1 (555) 123-4567</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <i class="fas fa-check-circle"></i>
+                <h2>Registration Successful!</h2>
+            </div>
+            <div class="modal-body">
+                <p>Thank you for registering for the Web Development Workshop 2025!</p>
+                <p>We've sent a confirmation email to your registered email address with all the details.</p>
+                <div class="modal-actions">
+                    <button class="modal-button primary" onclick="closeModal()">Continue</button>
+                    <a href="index.html" class="modal-button secondary">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Registration form handling
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const submitButton = document.querySelector('.submit-button');
+            const loading = document.querySelector('.button-loading');
+            
+            // Show loading state
+            submitButton.classList.add('loading');
+            loading.style.display = 'inline-block';
+            
+            // Simulate form submission
+            setTimeout(() => {
+                submitButton.classList.remove('loading');
+                loading.style.display = 'none';
+                document.getElementById('successModal').style.display = 'flex';
+            }, 2000);
+        });
+
+        function closeModal() {
+            document.getElementById('successModal').style.display = 'none';
+        }
+
+        // Form validation
+        const inputs = document.querySelectorAll('input, textarea, select');
+        inputs.forEach(input => {
+            input.addEventListener('blur', validateField);
+            input.addEventListener('input', clearError);
+        });
+
+        function validateField(e) {
+            const field = e.target;
+            if (field.hasAttribute('required') && !field.value.trim()) {
+                showError(field, 'This field is required');
+            } else if (field.type === 'email' && field.value && !isValidEmail(field.value)) {
+                showError(field, 'Please enter a valid email address');
+            } else {
+                clearError(field);
+            }
+        }
+
+        function clearError(field) {
+            field.classList.remove('error');
+            const errorMsg = field.parentNode.querySelector('.error-message');
+            if (errorMsg) {
+                errorMsg.remove();
+            }
+        }
+
+        function showError(field, message) {
+            field.classList.add('error');
+            const errorMsg = document.createElement('div');
+            errorMsg.className = 'error-message';
+            errorMsg.textContent = message;
+            field.parentNode.appendChild(errorMsg);
+        }
+
+        function isValidEmail(email) {
+            return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        }
+    </script>
+</body>
+</html>
